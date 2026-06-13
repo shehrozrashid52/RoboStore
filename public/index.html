@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>RoboStore | Premium Robotics E-Store</title><meta name="description" content="RoboStore robotics e-commerce web app with product catalogue, cart, checkout and backend order API."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><link rel="apple-touch-icon" href="assets/favicon.svg"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><link rel="stylesheet" href="css/style.css"></head><body><div class="shell" data-page="home" data-category=""><header class="topbar">
+  <a class="brand" href="index.html" aria-label="RoboStore home"><img src="assets/robostore-logo.svg" alt="RoboStore"></a>
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="products.html" data-nav="products">Products</a>
+    <div class="dropdown"><button class="drop-trigger" type="button">Shop <i class="fa-solid fa-chevron-down"></i></button><div class="dropdown-menu">
+      <a href="robotics.html">Robotics Kits</a><a href="arduino.html">Arduino Projects</a><a href="components.html">Components</a><a href="sensors.html">Sensors & Modules</a>
+    </div></div>
+    <a href="brands.html" data-nav="brands">Brands</a>
+    <a href="faq.html" data-nav="faq">FAQs</a>
+    <a href="contact.html" data-nav="contact">Contact</a>
+  </nav>
+  <div class="nav-actions"><a class="quote-btn" href="contact.html">Get Quote</a><a class="cart-btn" href="cart.html" aria-label="Open cart"><i class="fa-solid fa-bag-shopping"></i><span id="cartCount">0</span></a><button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button></div>
+</header><main><section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><i class="fa-solid fa-bolt"></i> Robotics e-store</span>
+      <h1>Build Robots Faster</h1>
+      <p>Shop robotics kits, Arduino projects, sensors and components with real product images, fast cart actions and a clean checkout flow.</p>
+      <div class="hero-actions"><a class="primary" href="products.html">Shop products <i class="fa-solid fa-arrow-right"></i></a><a class="secondary" href="contact.html">Request a part</a></div>
+      <div class="hero-search"><i class="fa-solid fa-magnifying-glass"></i><input id="homeSearch" placeholder="Search robotics kits, Arduino, sensors..."></div>
+      <div class="trust-row"><span><i class="fa-solid fa-lock"></i> Secure checkout</span><span><i class="fa-solid fa-truck-fast"></i> Fast delivery</span><span><i class="fa-solid fa-headset"></i> Order support</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Featured robotics product">
+      <div class="showcase-card">
+        <div class="showcase-top"><span>Featured Kit</span><b>PKR 9,900</b></div>
+        <img src="assets/products/starterkit.webp" alt="Arduino Robotics Starter Kit">
+        <h3>Arduino Robotics & IoT Starter Kit</h3>
+        <p>Premium project-ready kit for robotics, sensors and IoT learning.</p>
+        <div class="showcase-actions"><a class="primary" href="arduino.html">View kit</a><button class="secondary" type="button" data-add="a001">Add cart</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="category-row" id="homeCategories"></div>
+</section><section class="section"><div class="section-head"><div><span class="eyebrow"><i class="fa-solid fa-layer-group"></i> Featured catalogue</span><h2>Professional robotics products.</h2></div><a class="secondary" href="products.html">View all products</a></div><div class="grid" id="featuredGrid"></div></section><section class="section"><div class="banner"><div><span class="eyebrow">Why RoboStore</span><h2>A complete online ordering flow.</h2><p>Browse real robotics products, review key details, add items to cart and complete checkout through a professional store experience.</p><a class="primary" href="products.html">Start shopping <i class="fa-solid fa-arrow-right"></i></a></div><div class="mini-grid"><div class="mini-box"><i class="fa-solid fa-credit-card"></i><h3>Payment choice</h3><p>Cash on Delivery, EasyPaisa, JazzCash and Bank Transfer.</p></div><div class="mini-box"><i class="fa-solid fa-database"></i><h3>Order tracking</h3><p>Every checkout creates a clear order ID for follow-up.</p></div><div class="mini-box"><i class="fa-solid fa-envelope"></i><h3>Fast support</h3><p>Contact and product request forms keep customer queries organised.</p></div><div class="mini-box"><i class="fa-solid fa-location-arrow"></i><h3>Smooth journey</h3><p>Move from catalogue to cart and checkout without confusion.</p></div></div></div></section></main><footer class="footer"><div><a class="brand" href="index.html" aria-label="RoboStore home"><img src="assets/robostore-logo.svg" alt="RoboStore"></a><p>Premium robotics kits, Arduino projects, sensors and electronics components for students, makers and labs.</p></div><div class="footer-links"><a href="products.html">Shop</a><a href="faq.html">FAQs</a><a href="contact.html">Support</a><a href="cart.html">Cart</a></div></footer><button class="floating-ai" id="compareBtn" type="button"><i class="fa-solid fa-scale-balanced"></i><br><small>Compare</small></button><div class="overlay" id="overlay"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h3>Your Cart</h3><button class="icon-btn" id="closeDrawer" type="button"><i class="fa-solid fa-xmark"></i></button></div><div class="drawer-body" id="drawerItems"></div><div class="drawer-foot"><div class="summary-line"><span>Subtotal</span><b id="drawerSubtotal">PKR 0</b></div><a class="primary" style="width:100%;margin-top:14px" href="cart.html">View cart</a></div></aside><dialog class="modal" id="productModal"><button class="icon-btn modal-close" id="closeModal" type="button"><i class="fa-solid fa-xmark"></i></button><div id="modalContent"></div></dialog><div class="toast" id="toast"></div></div><script src="js/products.js"></script><script src="js/app.js"></script></body></html>
